@@ -432,7 +432,7 @@
       "current_review": "archived_not_reverified"
     },
     {
-      "id": "wesop.archived_qa",
+      "id": "staffing_ux.archived_qa",
       "value": {
         "unit_and_build_checks": 58,
         "public_https_browser_checks": 278,
@@ -442,13 +442,13 @@
       "source": [
         {
           "kind": "private_operating_record",
-          "reference": "wesop-prototype-qa-archive"
+          "reference": "staffing-ux-prototype-qa-archive"
         }
       ],
       "command": null,
-      "scope": "WESOP 교육용 프로토타입의 보관된 QA 기록. 단위·빌드 검사 58건과 공개 HTTPS 브라우저 검사 278건.",
-      "public_copy_ko": "WESOP 보관 QA 기록은 단위·빌드 검사 58건, 공개 HTTPS 브라우저 검사 278건입니다.",
-      "public_copy_en": "Archived WESOP QA records 58 unit and build checks and 278 public HTTPS browser checks.",
+      "scope": "매장 인력·근무 관리 UX 프로토타입의 보관된 QA 기록. 단위·빌드 검사 58건과 공개 HTTPS 브라우저 검사 278건.",
+      "public_copy_ko": "매장 인력·근무 관리 프로토타입의 보관 QA 기록은 단위·빌드 검사 58건, 공개 HTTPS 브라우저 검사 278건입니다.",
+      "public_copy_en": "Archived store staffing prototype QA records: 58 unit and build checks and 278 public HTTPS browser checks.",
       "exclusions": [
         "실제 참여자는 0명이고 사용자 가설은 검증하지 않았습니다.",
         "물리 기기 검사는 실행하지 않았습니다.",
