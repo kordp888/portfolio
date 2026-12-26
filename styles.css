@@ -20,3 +20,4 @@ section{padding-top:62px!important;padding-bottom:64px!important;border-top:1px 
 @media print{.flow{max-width:none}}
 #ops-assistant .case-figure>a{background:var(--wash)}#ops-assistant .case-figure img{object-position:center}
 #krafton .case-figure>a{height:auto;background:#fff}#krafton .case-figure img{height:auto}
+#wesop .case-figure img{object-position:top right}
