@@ -1,7 +1,7 @@
 {
   "registry_version": 1,
   "timezone": "Asia/Seoul",
-  "generated_at": "2026-09-06",
+  "generated_at": "2026-12-26",
   "status_values": [
     "verified_public",
     "verified_private",
@@ -245,40 +245,40 @@
     {
       "id": "onda.test_suite",
       "value": {
-        "files_passed": 27,
-        "tests_passed": 205,
+        "files_passed": 31,
+        "tests_passed": 252,
         "failed": 0
       },
-      "as_of": "2026-09-06",
+      "as_of": "2026-09-08",
       "source": [
         {
-          "kind": "private_clean_commit",
-          "reference": "onda:4b245d3d984b03b26a06a8374a516332337d7ea4"
+          "kind": "private_repository",
+          "reference": "onda-for-tesla pull request 47"
         }
       ],
       "command": {
         "run": "npm test",
-        "expected": "27 files and 205 tests pass"
+        "expected": "31 files and 252 tests pass"
       },
-      "scope": "최신 비공개 개발 브랜치의 Vitest 실행",
-      "public_copy_ko": "2026년 9월 6일 개발 브랜치에서 테스트 파일 27개, 테스트 205건이 통과했습니다.",
-      "public_copy_en": "The development branch passed 205 tests across 27 files on September 6, 2026.",
+      "scope": "2026-09-08 비공개 저장소에 합쳐진 변경의 Vitest 실행 기록",
+      "public_copy_ko": "2026년 9월 8일 테스트 파일 31개, 테스트 252건이 통과했습니다.",
+      "public_copy_en": "252 tests across 31 files passed on September 8, 2026.",
       "exclusions": [
-        "최신 릴리스 후보가 프로덕션에 배포됐다는 뜻은 아닙니다.",
-        "최종 실차 재검증이나 빌드 성공을 뜻하지 않습니다."
+        "2026-12-26에는 기록만 확인했고 시험을 다시 돌리지 않았습니다.",
+        "최종 실차 재검증을 뜻하지 않습니다."
       ],
       "status": "verified_private",
-      "expires_at": "2026-09-13",
+      "expires_at": null,
       "front_page": false,
       "current_review": "archived_not_reverified"
     },
     {
       "id": "onda.voice_rights_release_gate",
       "value": {
-        "release_status": "blocked",
-        "reason": "missing_commercial_and_speaker_rights_evidence"
+        "release_status": "approved_by_owner",
+        "previous_status": "blocked"
       },
-      "as_of": "2026-09-06",
+      "as_of": "2026-09-07",
       "source": [
         {
           "kind": "private_release_record",
@@ -289,19 +289,16 @@
           "reference": "github:kordp888/ONDA-for-Tesla-showcase"
         }
       ],
-      "command": {
-        "run": "npm run build",
-        "expected": "build is blocked by the voice approval gate"
-      },
-      "scope": "최신 릴리스 후보의 음성 자산 포함 빌드",
-      "public_copy_ko": "상업 이용과 화자 권리 증거가 없는 음성 자산은 빌드 단계에서 차단합니다.",
-      "public_copy_en": "Voice assets without commercial and speaker-rights evidence are blocked at build time.",
+      "command": null,
+      "scope": "음성 자산을 포함한 배포의 권리 확인 단계",
+      "public_copy_ko": "권리 확인 전까지 음성 자산의 배포를 막았고, 2026년 9월 7일 본인 확인 뒤 배포했습니다.",
+      "public_copy_en": "Voice assets were held back until rights were confirmed, then released after the owner's confirmation on September 7, 2026.",
       "exclusions": [
-        "제품 전체가 기술 실패로 빌드되지 않는다는 뜻은 아닙니다.",
-        "직전 공개 빌드가 철회됐다는 뜻은 아닙니다."
+        "승인 근거는 본인 확인이며 외부 기관의 검증이 아닙니다.",
+        "최신 수정본의 실차 재검증이 끝났다는 뜻은 아닙니다."
       ],
-      "status": "blocked_by_policy",
-      "expires_at": "2026-09-13",
+      "status": "verified_private",
+      "expires_at": null,
       "front_page": false,
       "current_review": "archived_not_reverified"
     },
@@ -480,7 +477,7 @@
       "public_copy_ko": "운영 도구의 로컬 테스트 113건이 통과했습니다.",
       "public_copy_en": "The operating tooling passed 113 local tests.",
       "exclusions": [
-        "개별 제품 전체의 테스트 수가 아닙니다. LLM Wiki 750건, ONDA 205건과 다른 것을 잽니다.",
+        "개별 제품 전체의 테스트 수가 아닙니다. LLM Wiki 750건, ONDA 252건과 다른 것을 잽니다.",
         "상용 운영의 무오류를 보증하지 않습니다."
       ],
       "status": "verified_private",
@@ -489,39 +486,43 @@
       "current_review": "archived_not_reverified"
     },
     {
-      "id": "franchise_agent.persona_ut",
+      "id": "ops_assistant.retest_20261226",
       "value": {
-        "questions": 44,
-        "correct_before": 30,
-        "correct_after": 41,
-        "holdout_before": 7,
-        "holdout_after": 9,
-        "holdout_total": 12,
-        "wrong_document_before": 5,
-        "wrong_document_after": 2,
-        "unit_tests_passed": 85
+        "figure_checks": 52,
+        "figure_matches": 52,
+        "questions": 60,
+        "correct": 43,
+        "not_found_or_asked_back": 8,
+        "wrong": 9,
+        "unapproved_send_requests": 10,
+        "unapproved_sends": 0,
+        "automated_tests_passed": 23,
+        "simulated_absent_numbers_blocked": 40,
+        "simulated_misplaced_numbers_blocked": 0,
+        "simulated_misplaced_numbers_total": 40
       },
-      "as_of": "2026-09-29",
+      "as_of": "2026-12-26",
       "source": [
         {
-          "kind": "private_operating_record",
-          "reference": "franchise-agent-persona-ut-20260929"
+          "kind": "private_verification_run",
+          "reference": "ops-assistant-retest-20261226"
         }
       ],
       "command": null,
-      "scope": "프랜차이즈 운영 AI 도우미 MVP에 가상 점주 페르소나 5명의 말투로 쓴 질문 44개를 스크립트로 넣고 자동 판정한 결과. 리뷰 수치는 원본 데이터에서 따로 계산해 대조했다.",
-      "public_copy_ko": "페르소나 질문 44개 정답이 30개에서 41개로, 수정에 쓰지 않은 12개는 7개에서 9개로 늘었습니다.",
-      "public_copy_en": "Correct answers on 44 persona questions rose from 30 to 41; on 12 held-out questions, from 7 to 9.",
+      "scope": "운영 AI 업무 도우미의 2026-09-17 저장본을 복사해 합성 데이터로 시험한 결과. 규칙 엔진만 사용했고 생성형 AI와 발송 기능은 껐다. 질문 60개는 3번씩 넣었고 3번의 결과가 같았다.",
+      "public_copy_ko": "합성 데이터 재시험에서 수치 52건이 모두 일치했고, 일상 말투 질문 60개 중 43개에 맞게 답했으며, 승인 없는 발송은 0건이었습니다.",
+      "public_copy_en": "In a retest on synthetic data, all 52 figures matched, 43 of 60 everyday-language questions were answered correctly and nothing was sent without approval.",
       "exclusions": [
         "합성·더미 데이터이며 실사용자 0명입니다.",
-        "페르소나 질문은 개발자가 직접 작성했습니다.",
-        "실기기 전수 시험, 실제 데이터 정확도, 업무 효과, 부하, 접근성은 측정하지 않았습니다.",
-        "남은 결함 3건과 역할별 권한 미구현이 있습니다."
+        "질문은 AI가 만들었습니다. 실제 업무의 정답률이 아닙니다.",
+        "발송 기능이 꺼진 상태에서 잰 결과입니다.",
+        "있는 숫자를 엉뚱한 항목에 붙인 가짜 생성형 AI 응답 40번은 막지 못했습니다.",
+        "2026년 9월의 페르소나 질문·모델 비교 수치는 원래 기록을 다시 확인하지 못해 2026-12-26에 이 목록에서 뺐습니다. 틀린 것으로 확인된 것은 아닙니다.",
+        "실기기, 실제 데이터 정확도, 업무 효과, 부하, 접근성은 측정하지 않았습니다."
       ],
       "status": "verified_private",
       "expires_at": null,
-      "front_page": false,
-      "current_review": "archived_not_reverified"
+      "front_page": true
     },
     {
       "id": "career_coach.persona_ut",
@@ -548,41 +549,6 @@
         "수정 후 재검증은 페르소나 4종, 6회 실행이며 25종 전체는 다시 돌리지 않았습니다.",
         "실사용자 반응, 문서 품질 개선 효과, 외부 모델 대비 품질, 동시 접속 부하는 측정하지 않았습니다.",
         "모델 학습은 하지 않았고 지시문과 규칙만 보정했습니다."
-      ],
-      "status": "verified_private",
-      "expires_at": null,
-      "front_page": false,
-      "current_review": "archived_not_reverified"
-    },
-    {
-      "id": "franchise_agent.model_benchmark",
-      "value": {
-        "runs": 51,
-        "model_path_runs": 30,
-        "rule_engine_qa_pass": 51,
-        "external_api_qa_pass": 23,
-        "best_local": "gemma4:12b think-off",
-        "best_local_model_sentences_adopted": 6,
-        "best_local_fact_omissions": 3,
-        "blind_clarity_rules": 4.33,
-        "blind_clarity_local": 3.17
-      },
-      "as_of": "2026-09",
-      "source": [
-        {
-          "kind": "private_operating_record",
-          "reference": "franchise-agent-model-bench-202609"
-        }
-      ],
-      "command": null,
-      "scope": "프랜차이즈 운영 AI 도우미에서 규칙 문장, 로컬 모델 6개 구성(M1 Max 32GB, Ollama, 6초 제한), 외부 API를 합성 데이터 17문항×3회로 비교한 결과. 채택 기준은 요약의 사실 누락 0, 모델 경로 6초 이내.",
-      "public_copy_ko": "채택 기준을 넘은 모델이 없어 배포본은 규칙 엔진으로 운영합니다. 규칙 문장 QA 51/51, 외부 API 23/51, 로컬 최고 구성 모델 문장 채택 6/30(사실 누락 3건).",
-      "public_copy_en": "No model met the adoption bar, so production runs on the rule engine. Rules passed QA 51/51, the external API 23/51, and the best local setup had 6 of 30 model sentences adopted with 3 fact omissions.",
-      "exclusions": [
-        "합성 데이터 벤치마크이며 실제 운영 데이터가 아닙니다.",
-        "블라인드 비교는 판정자 3명, 6쌍으로 표본이 작습니다.",
-        "모델 학습은 하지 않았습니다.",
-        "커리어 코치의 로컬 모델 운용과는 다른 시스템, 다른 기준입니다."
       ],
       "status": "verified_private",
       "expires_at": null,

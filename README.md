@@ -14,9 +14,10 @@
 |---|---|---|
 | 반복되는 콘텐츠 제작과 원본 대조 | Python으로 수집·LLM 초안·음성·영상·검증·비공개 업로드 연결, 개인 구현·운영 | 2026.09.09 정리한 과거 운영 집계에서 정시 파이프라인 업로드 게이트 도달 225건 중 37건 차단. [사례](projects/content-automation/). 정확도·오류 탐지율·효율 개선률이 아니며 원시 로그를 이번에 재집계하지 않았습니다. |
 | WESOP의 업무 흐름과 AI Agent 적용 범위 | SeSAC 기업 연계 프로젝트에서 프로토타입·MVP·데이터/API 접근 범위 협의 | 프로토타입·연동 요구사항 설계. [교육용 화면](https://wesop-shopsol-prototype.vercel.app/). 합성 데이터이며 상용 연동 완료·실데이터 접근·매출 효과를 뜻하지 않습니다. |
-| 경험과 직무를 연결하는 AI 해석의 확인 | Career Insight Coach, Next.js·TypeScript 웹 프로토타입 Vercel 배포 | 사용자가 AI 해석을 확인·수정하는 화면. [초대 코드가 필요한 베타 웹](https://career-insight-coach.vercel.app/). 저장·가져오기·내보내기·오류 상황은 확인·개선 중입니다. |
+| 경험과 직무를 연결하는 AI 해석의 확인 | Career Insight Coach, Next.js·TypeScript 웹 프로토타입 Vercel 배포 | 사용자가 AI 해석을 확인·수정하는 화면. [초대 코드가 필요한 베타 웹](https://career-insight-coach.vercel.app/). 2026.12.26 확인에서 AI 분석은 꺼져 있었습니다. 저장·가져오기·내보내기·오류 상황은 확인·개선 중입니다. |
+| 가맹본부의 리뷰·점검·매뉴얼 확인과 공지 작성 | 운영 AI 업무 도우미, 규칙 엔진 기반 웹 MVP, 개인 구현 | 2026.12.26 합성 데이터 재시험: 수치 대조 52건 모두 일치, 일상 말투 질문 60개 중 43개 정답, 승인 없는 발송 0건(발송 기능 꺼짐). [사례](projects/franchise-agent/). 질문은 AI가 만들었고 실사용자 검증 전입니다. |
 
-진행 중 사례: 2026.10.13 고용24 공모전에 「공고 요구와 경험 근거 비교」 기획안을 개인 참가로 제출했습니다. 접수는 본인 확인이며 선정은 정해지지 않았습니다. 구현과 모델 성능은 검증 전입니다. [사례 문서](docs/case-studies/work24.md).
+공모전 기획안: 2026.10.13 고용24 공모전에 「공고 요구와 경험 근거 비교」 기획안을 개인 참가로 제출했습니다. 접수는 본인 확인이며 대회는 2026.11.27 끝났습니다. 공개하는 것은 기획안과 합성 검증 자료까지입니다. [사례 문서](docs/case-studies/work24.md).
 
 각 주장의 상태(measured, target, not_run, unverified)와 날짜는 [근거표](docs/portfolio-evidence.md)에 있습니다.
 
@@ -28,9 +29,11 @@ I am pursuing Forward Deployed Engineer roles. I define requirements using exper
 
 The YouTube multichannel workflow connects collection, drafts, voice, video, source comparison and private upload. Historical figures compiled on 2026.09.09 report 37 blocked attempts out of 225 scheduled pipeline attempts reaching the upload gate. Raw logs were not recounted in this update. This is not accuracy, an error detection rate or an efficiency gain. Public release is a human decision.
 
-WESOP is a SeSAC industry collaboration prototype and integration requirements exercise, not employment or completed commercial integration. Career Insight Coach is a deployed Next.js/TypeScript web prototype that currently requires an invitation code; save, import, export and error states remain under review and improvement.
+WESOP is a SeSAC industry collaboration prototype and integration requirements exercise, not employment or completed commercial integration. Career Insight Coach is a deployed Next.js/TypeScript web prototype that currently requires an invitation code; AI analysis was off when checked on 2026.12.26, and save, import, export and error states remain under review and improvement.
 
-In progress: an individual proposal, "Comparing posting requirements with experience evidence", was submitted to the Work24 contest on 2026.10.13. I confirmed receipt myself; selection is pending, and implementation and model performance are not yet verified.
+The operations AI assistant is a rule-engine web MVP for franchise headquarters staff. Retested on synthetic data on 2026.12.26, all 52 figures matched separate calculations, 43 of 60 AI-written everyday questions were answered correctly and nothing was sent without approval (sending is switched off). It has not been validated with real users.
+
+Contest proposal: an individual proposal, "Comparing posting requirements with experience evidence", was submitted to the Work24 contest on 2026.10.13. I confirmed receipt myself, and the contest closed on 2026.11.27. Only the proposal and synthetic validation set are published here.
 
 ## 운영
 
